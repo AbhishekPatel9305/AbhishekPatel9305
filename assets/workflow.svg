@@ -32,7 +32,7 @@
   </rect>
   <text x="20" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9">01 · AUDIT DATA</text>
   <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Catch bugs before training</text>
-  <text x="20" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Bias checks, leakage fixes, honest baselines</text>
+  <text x="20" y="87" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Bias checks, leakage fixes, honest baselines</text>
 
   <!-- Connector 1 -->
   <use href="#conn1" stroke="url(#aFlow)" stroke-width="1.8" stroke-opacity="0.5"/>
@@ -52,7 +52,7 @@
   </rect>
   <text x="334" y="38" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9">02 · BUILD &amp; VERIFY</text>
   <text x="334" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Explainable, tested ML</text>
-  <text x="334" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Pipelines, counterfactuals, pytest + CI</text>
+  <text x="334" y="87" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Pipelines, counterfactuals, pytest + CI</text>
 
   <!-- Connector 2 -->
   <use href="#conn2" stroke="url(#bFlow)" stroke-width="1.8" stroke-opacity="0.5"/>
@@ -72,5 +72,5 @@
   </rect>
   <text x="647" y="38" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9">03 · SHIP LIVE</text>
   <text x="647" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Ready for real users</text>
-  <text x="647" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Live web apps, APIs &amp; offline extensions</text>
+  <text x="647" y="87" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Live web apps, APIs &amp; offline extensions</text>
 </svg>

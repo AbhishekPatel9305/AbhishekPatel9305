@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="Technical stack matrix: ML and NLP, App and Web, Engineering">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="166.5" rx="12" fill="url(#sBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Row 1: ML & NLP -->
+  <text x="24" y="42" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">ML &amp; NLP</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="160" y="23" width="86" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="175" cy="37" r="3" fill="#3B82F6"/><text x="184" y="41" fill="#E2E8F0">Python</text>
+    <rect x="256" y="23" width="110" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="271" cy="37" r="3" fill="#F59E0B"/><text x="280" y="41" fill="#E2E8F0">scikit-learn</text>
+    <rect x="376" y="23" width="86" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="391" cy="37" r="3" fill="#60A5FA"/><text x="400" y="41" fill="#E2E8F0">Pandas</text>
+    <rect x="472" y="23" width="86" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="487" cy="37" r="3" fill="#14B8A6"/><text x="496" y="41" fill="#E2E8F0">NumPy</text>
+    <rect x="568" y="23" width="116" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="583" cy="37" r="3" fill="#FACC15"/><text x="592" y="41" fill="#E2E8F0">Transformers</text>
+    <rect x="694" y="23" width="108" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="709" cy="37" r="3" fill="#818CF8"/><text x="718" y="41" fill="#E2E8F0">TF-IDF / NMF</text>
+  </g>
+
+  <line x1="24" y1="62" x2="876" y2="62" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Row 2: App & Web -->
+  <text x="24" y="92" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">APP &amp; WEB</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="160" y="73" width="98" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="175" cy="87" r="3" fill="#F87171"/><text x="184" y="91" fill="#E2E8F0">Streamlit</text>
+    <rect x="268" y="73" width="106" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="283" cy="87" r="3" fill="#3B82F6"/><text x="292" y="91" fill="#E2E8F0">TypeScript</text>
+    <rect x="384" y="73" width="104" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="399" cy="87" r="3" fill="#FACC15"/><text x="408" y="91" fill="#E2E8F0">JavaScript</text>
+    <rect x="498" y="73" width="80" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="513" cy="87" r="3" fill="#38BDF8"/><text x="522" y="91" fill="#E2E8F0">React</text>
+    <rect x="588" y="73" width="122" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="603" cy="87" r="3" fill="#2DD4BF"/><text x="612" y="91" fill="#E2E8F0">Chrome MV3</text>
+    <rect x="720" y="73" width="102" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="735" cy="87" r="3" fill="#A5B4FC"/><text x="744" y="91" fill="#E2E8F0">REST APIs</text>
+  </g>
+
+  <line x1="24" y1="112" x2="876" y2="112" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Row 3: Engineering -->
+  <text x="24" y="142" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">ENGINEERING</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="160" y="123" width="66" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="175" cy="137" r="3" fill="#FB923C"/><text x="184" y="141" fill="#E2E8F0">Git</text>
+    <rect x="236" y="123" width="136" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="251" cy="137" r="3" fill="#60A5FA"/><text x="260" y="141" fill="#E2E8F0">GitHub Actions</text>
+    <rect x="382" y="123" width="84" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="397" cy="137" r="3" fill="#4ADE80"/><text x="406" y="141" fill="#E2E8F0">pytest</text>
+    <rect x="476" y="123" width="84" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="491" cy="137" r="3" fill="#E2E8F0"/><text x="500" y="141" fill="#E2E8F0">Vercel</text>
+    <rect x="570" y="123" width="132" height="28" rx="6" fill="#131F35" stroke="#1E3A5F"/><circle cx="585" cy="137" r="3" fill="#14B8A6"/><text x="594" y="141" fill="#E2E8F0">Streamlit Cloud</text>
+  </g>
+</svg>
