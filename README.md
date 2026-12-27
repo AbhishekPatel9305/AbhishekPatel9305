@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v3.svg" alt="Abhishek Kumar — AI/ML Engineer" width="100%" />
+<a href="https://abhishek-kumar-portfolio-lxx.caffeine.xyz/"><img src="assets/hero-v3.svg" alt="Abhishek Kumar — AI/ML Engineer" width="100%" /></a>
 
 <br/>
 
@@ -14,7 +14,11 @@
 
 <br/>
 
-<img src="assets/focus-v3.svg" alt="Core focus: Applied ML, NLP and LLMs, Full-Stack AI" width="100%" />
+<a href="#selected-projects"><img src="assets/focus-v3.svg" alt="Core focus: Applied ML, NLP and LLMs, Full-Stack AI" width="100%" /></a>
+
+<br/>
+
+<a href="https://github.com/AbhishekPatel9305?tab=repositories"><img src="assets/stats.svg" alt="Live GitHub activity statistics auto-updated daily via GitHub Actions" width="100%" /></a>
 
 ---
 
@@ -71,4 +75,4 @@
 
 ### Technical Stack
 
-<img src="assets/stack.svg" alt="Technical stack: Python, scikit-learn, Pandas, NumPy, Transformers, TF-IDF/NMF, Streamlit, TypeScript, JavaScript, React, Chrome MV3, REST APIs, Git, GitHub Actions, pytest, Vercel, Streamlit Cloud" width="100%" />
+<a href="https://github.com/AbhishekPatel9305?tab=repositories"><img src="assets/stack.svg" alt="Technical stack: Python, scikit-learn, Pandas, NumPy, Transformers, TF-IDF/NMF, Streamlit, TypeScript, JavaScript, React, Chrome MV3, REST APIs, Git, GitHub Actions, pytest, Vercel, Streamlit Cloud" width="100%" /></a>
