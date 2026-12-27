@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Abhishek Kumar — AI/ML Engineer" width="100%" />
+<img src="assets/hero-v2.svg" alt="Abhishek Kumar — AI/ML Engineer" width="100%" />
 
 <br/>
 
@@ -14,11 +14,11 @@
 
 ---
 
-<img src="assets/workflow.svg" alt="Engineering approach: Audit data, Build and verify, Ship live" width="100%" />
+<img src="assets/workflow-v2.svg" alt="Engineering approach: Audit data, Build and verify, Ship live" width="100%" />
 
 <br/>
 
-<img src="assets/telemetry.svg" alt="Verified metrics: 0.9947 CV Macro F1, 250-tree offline JS RF, 3 languages NLP, 26 of 26 tests passing" width="100%" />
+<img src="assets/telemetry-v2.svg" alt="Verified metrics: 0.9947 CV Macro F1, 250-tree offline JS RF, 3 languages NLP, 26 of 26 tests passing" width="100%" />
 
 ---
 
