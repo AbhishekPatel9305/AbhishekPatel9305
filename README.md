@@ -8,7 +8,7 @@
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/abhishekkumar9305/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36"/></a>
 &nbsp;&nbsp;
-<a href="mailto:abhishek7783patel@gmail.com"><img src="assets/btn-email.svg" alt="Email abhishek7783patel@gmail.com" height="36"/></a>
+<a href="mailto:abhishek7783patel@gmail.com"><img src="assets/btn-email-v2.svg" alt="Email abhishek7783patel@gmail.com" height="36"/></a>
 
 </div>
 
