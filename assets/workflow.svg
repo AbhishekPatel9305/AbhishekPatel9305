@@ -1,38 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="118" viewBox="0 0 900 118" role="img" aria-label="Engineering workflow: Audit data, Build and test, Ship live">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-label="Animated ML Engineering Pipeline: Audit Data, Build and Verify, Ship Live">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
-    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="aFlow" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#14B8A6"/>
       <stop offset="100%" stop-color="#3B82F6"/>
     </linearGradient>
+    <linearGradient id="bFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <filter id="pGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="conn1" d="M 274 61 L 312 61"/>
+    <path id="conn2" d="M 588 61 L 626 61"/>
   </defs>
 
-  <!-- Step 1 -->
-  <rect x="0.75" y="10.75" width="272" height="96" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="20" y="36" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">01 · AUDIT DATA</text>
-  <text x="20" y="61" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="600">Catch bugs before modeling</text>
-  <text x="20" y="83" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Bias checks, leakage fixes, honest baselines</text>
+  <!-- Card 1: sequential highlight pulse -->
+  <rect x="0.75" y="10.75" width="272" height="100" rx="12" fill="url(#cBg)" stroke="#1E293B" stroke-width="1.5">
+    <animate attributeName="stroke" values="#14B8A6;#1E293B;#1E293B;#14B8A6" keyTimes="0;0.33;0.85;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="18" y="10.75" width="82" height="2.5" rx="1.25" fill="#14B8A6">
+    <animate attributeName="opacity" values="1;0.25;0.25;1" keyTimes="0;0.33;0.85;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="20" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9">01 · AUDIT DATA</text>
+  <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Catch bugs before training</text>
+  <text x="20" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Bias checks, leakage fixes, honest baselines</text>
 
   <!-- Connector 1 -->
-  <line x1="280" y1="59" x2="306" y2="59" stroke="url(#arrowGrad)" stroke-width="2" stroke-linecap="round"/>
-  <polygon points="304,54 313,59 304,64" fill="#3B82F6"/>
+  <use href="#conn1" stroke="url(#aFlow)" stroke-width="1.8" stroke-opacity="0.5"/>
+  <polygon points="305,56 313,61 305,66" fill="#3B82F6"/>
+  <circle r="3.4" fill="#2DD4BF" filter="url(#pGlow)">
+    <animateMotion dur="2s" repeatCount="indefinite" begin="0s">
+      <mpath href="#conn1"/>
+    </animateMotion>
+  </circle>
 
-  <!-- Step 2 -->
-  <rect x="314.75" y="10.75" width="272" height="96" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="334" y="36" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">02 · BUILD &amp; VERIFY</text>
-  <text x="334" y="61" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="600">Modular &amp; explainable ML</text>
-  <text x="334" y="83" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Pipelines, counterfactuals, pytest + CI</text>
+  <!-- Card 2 -->
+  <rect x="314.75" y="10.75" width="272" height="100" rx="12" fill="url(#cBg)" stroke="#1E293B" stroke-width="1.5">
+    <animate attributeName="stroke" values="#1E293B;#3B82F6;#1E293B;#1E293B" keyTimes="0;0.33;0.66;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="332" y="10.75" width="96" height="2.5" rx="1.25" fill="#3B82F6">
+    <animate attributeName="opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.33;0.66;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="334" y="38" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9">02 · BUILD &amp; VERIFY</text>
+  <text x="334" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Explainable, tested ML</text>
+  <text x="334" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Pipelines, counterfactuals, pytest + CI</text>
 
   <!-- Connector 2 -->
-  <line x1="594" y1="59" x2="620" y2="59" stroke="url(#arrowGrad)" stroke-width="2" stroke-linecap="round"/>
-  <polygon points="618,54 627,59 618,64" fill="#3B82F6"/>
+  <use href="#conn2" stroke="url(#bFlow)" stroke-width="1.8" stroke-opacity="0.5"/>
+  <polygon points="619,56 627,61 619,66" fill="#818CF8"/>
+  <circle r="3.4" fill="#60A5FA" filter="url(#pGlow)">
+    <animateMotion dur="2s" repeatCount="indefinite" begin="0.8s">
+      <mpath href="#conn2"/>
+    </animateMotion>
+  </circle>
 
-  <!-- Step 3 -->
-  <rect x="627.25" y="10.75" width="272" height="96" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="647" y="36" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">03 · SHIP LIVE</text>
-  <text x="647" y="61" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="600">Usable by real people</text>
-  <text x="647" y="83" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Live web apps, APIs &amp; offline extensions</text>
+  <!-- Card 3 -->
+  <rect x="627.25" y="10.75" width="272" height="100" rx="12" fill="url(#cBg)" stroke="#1E293B" stroke-width="1.5">
+    <animate attributeName="stroke" values="#1E293B;#1E293B;#818CF8;#1E293B" keyTimes="0;0.55;0.80;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="645" y="10.75" width="76" height="2.5" rx="1.25" fill="#818CF8">
+    <animate attributeName="opacity" values="0.25;0.25;1;0.25" keyTimes="0;0.55;0.80;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="647" y="38" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9">03 · SHIP LIVE</text>
+  <text x="647" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Ready for real users</text>
+  <text x="647" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12">Live web apps, APIs &amp; offline extensions</text>
 </svg>

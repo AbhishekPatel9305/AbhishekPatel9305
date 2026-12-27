@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" role="img" aria-label="Verified engineering highlights strip">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="82.5" rx="12" fill="url(#tBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Metric 1 -->
+  <text x="26" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="800">0.9947</text>
+  <text x="26" y="54" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">CV MACRO F1 · FAKE PROFILE ML</text>
+  <rect x="26" y="65" width="160" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="26" y="65" width="0" height="3" rx="1.5" fill="url(#bar1)">
+    <animate attributeName="width" values="0;158;158" keyTimes="0;0.35;1" dur="3.5s" fill="freeze"/>
+  </rect>
+
+  <line x1="225" y1="18" x2="225" y2="66" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Metric 2 -->
+  <text x="251" y="34" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="800">250 trees</text>
+  <text x="251" y="54" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">OFFLINE JS RF · 0.0000 DIFF</text>
+  <rect x="251" y="65" width="160" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="251" y="65" width="0" height="3" rx="1.5" fill="#14B8A6">
+    <animate attributeName="width" values="0;160;160" keyTimes="0;0.45;1" dur="3.5s" fill="freeze"/>
+  </rect>
+
+  <line x1="450" y1="18" x2="450" y2="66" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Metric 3 -->
+  <text x="476" y="34" fill="#60A5FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="800">3 langs</text>
+  <text x="476" y="54" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">EN · HINGLISH · HINDI NLP</text>
+  <rect x="476" y="65" width="160" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="476" y="65" width="0" height="3" rx="1.5" fill="#3B82F6">
+    <animate attributeName="width" values="0;142;142" keyTimes="0;0.55;1" dur="3.5s" fill="freeze"/>
+  </rect>
+
+  <line x1="675" y1="18" x2="675" y2="66" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Metric 4 -->
+  <circle cx="712" cy="27" r="4" fill="#4ADE80">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="724" y="34" fill="#4ADE80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="800">26 / 26</text>
+  <text x="701" y="54" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">AUTOMATED TESTS · CI GREEN</text>
+  <rect x="701" y="65" width="170" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="701" y="65" width="0" height="3" rx="1.5" fill="#4ADE80">
+    <animate attributeName="width" values="0;170;170" keyTimes="0;0.65;1" dur="3.5s" fill="freeze"/>
+  </rect>
+</svg>

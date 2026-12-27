@@ -14,6 +14,10 @@
 
 <img src="assets/workflow.svg" alt="Engineering approach: Audit data, Build and verify, Ship live" width="100%" />
 
+<br/>
+
+<img src="assets/telemetry.svg" alt="Verified engineering metrics strip: 0.9947 CV Macro F1, 250-tree offline JS RF, 3 languages NLP, 26 of 26 tests passing" width="100%" />
+
 ---
 
 ### Selected Projects
