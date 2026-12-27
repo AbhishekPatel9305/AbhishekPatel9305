@@ -236,7 +236,7 @@ def render_svg(stats: dict) -> str:
       <line x1="656" y1="51" x2="656" y2="91" stroke="#1E293B" stroke-width="1"/>
 
       <text x="682" y="72" fill="#60A5FA" font-size="24" font-weight="800">{stats['followers']}</text>
-      <text x="682" y="89" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">FOLLOWERS</text>
+      <text x="682" y="89" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">{'FOLLOWER' if stats['followers'] == 1 else 'FOLLOWERS'}</text>
     </g>
 
     <line x1="26" y1="101" x2="874" y2="101" stroke="#1E293B" stroke-width="1"/>
