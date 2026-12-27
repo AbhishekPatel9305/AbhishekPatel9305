@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Abhishek Kumar — AI/ML Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="50%" stop-color="#0A1120"/>
+      <stop offset="100%" stop-color="#0F1B33"/>
+    </linearGradient>
+
+    <linearGradient id="laser" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#14B8A6"/>
+      <stop offset="60%" stop-color="#3B82F6"/>
+      <stop offset="85%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <radialGradient id="orbA" cx="80%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30">
+        <animate attributeName="stop-opacity" values="0.18;0.36;0.18" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbB" cx="14%" cy="88%" r="38%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.22">
+        <animate attributeName="stop-opacity" values="0.12;0.28;0.12" dur="5.6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.65" stroke-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="clip">
+      <rect width="900" height="240" rx="16"/>
+    </clipPath>
+
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Smooth entrance reveal of entire card -->
+    <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze"/>
+
+    <!-- Background layers -->
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <rect width="900" height="240" fill="url(#grid)"/>
+    <rect width="900" height="240" fill="url(#orbA)"/>
+    <rect width="900" height="240" fill="url(#orbB)"/>
+
+    <!-- Scanner beam over neural network -->
+    <rect x="545" y="-54" width="355" height="54" fill="url(#scan)">
+      <animate attributeName="y" values="-54;248;-54" dur="6.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top sweeping laser bar -->
+    <rect x="-340" y="0" width="340" height="3.2" fill="url(#laser)">
+      <animate attributeName="x" values="-340;900" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Flowing signal waveform along bottom -->
+    <path d="M 0 218 Q 80 186, 160 204 T 320 208 T 480 198 T 640 212 T 800 204 T 900 214"
+          fill="none" stroke="url(#waveGrad)" stroke-width="1.5" stroke-dasharray="12 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-72" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Neural constellation pops in with smooth scale/opacity -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.7s" fill="freeze"/>
+
+      <!-- Counter-rotating orbital rings -->
+      <g transform="translate(700, 118)" fill="none">
+        <circle r="48" stroke="#14B8A6" stroke-opacity="0.24" stroke-width="1.1" stroke-dasharray="5 7">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="82" stroke="#3B82F6" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 10">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="110" stroke="#6366F1" stroke-opacity="0.09" stroke-width="0.9" stroke-dasharray="2 14">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Edges -->
+      <g fill="none" stroke-width="1.25">
+        <path d="M 596 52 L 700 118" stroke="#3B82F6" stroke-opacity="0.34"/>
+        <path d="M 596 52 L 704 42" stroke="#14B8A6" stroke-opacity="0.34"/>
+        <path d="M 596 120 L 700 118" stroke="#2DD4BF" stroke-opacity="0.36"/>
+        <path d="M 596 186 L 700 118" stroke="#3B82F6" stroke-opacity="0.32"/>
+        <path d="M 596 186 L 708 190" stroke="#6366F1" stroke-opacity="0.34"/>
+        <path d="M 704 42 L 800 84" stroke="#60A5FA" stroke-opacity="0.36"/>
+        <path d="M 700 118 L 800 84" stroke="#14B8A6" stroke-opacity="0.40"/>
+        <path d="M 700 118 L 804 156" stroke="#818CF8" stroke-opacity="0.38"/>
+        <path d="M 708 190 L 804 156" stroke="#3B82F6" stroke-opacity="0.34"/>
+        <path d="M 800 84 L 860 118" stroke="#2DD4BF" stroke-opacity="0.45"/>
+        <path d="M 804 156 L 860 118" stroke="#818CF8" stroke-opacity="0.45"/>
+      </g>
+
+      <!-- Glowing data packets -->
+      <g filter="url(#glow)">
+        <circle r="3.2" fill="#2DD4BF"><animateMotion path="M 596 52 L 704 42" dur="2.1s" repeatCount="indefinite" begin="0s"/></circle>
+        <circle r="3.4" fill="#60A5FA"><animateMotion path="M 596 52 L 700 118" dur="2.4s" repeatCount="indefinite" begin="0.3s"/></circle>
+        <circle r="2.8" fill="#2DD4BF"><animateMotion path="M 596 120 L 700 118" dur="1.9s" repeatCount="indefinite" begin="0.8s"/></circle>
+        <circle r="3.0" fill="#60A5FA"><animateMotion path="M 596 186 L 700 118" dur="2.2s" repeatCount="indefinite" begin="1.1s"/></circle>
+        <circle r="3.0" fill="#818CF8"><animateMotion path="M 596 186 L 708 190" dur="2.0s" repeatCount="indefinite" begin="0.2s"/></circle>
+        <circle r="3.2" fill="#38BDF8"><animateMotion path="M 704 42 L 800 84" dur="2.1s" repeatCount="indefinite" begin="0.6s"/></circle>
+        <circle r="3.4" fill="#2DD4BF"><animateMotion path="M 700 118 L 800 84" dur="2.0s" repeatCount="indefinite" begin="1.0s"/></circle>
+        <circle r="3.2" fill="#A5B4FC"><animateMotion path="M 700 118 L 804 156" dur="2.1s" repeatCount="indefinite" begin="0.5s"/></circle>
+        <circle r="2.8" fill="#60A5FA"><animateMotion path="M 708 190 L 804 156" dur="2.3s" repeatCount="indefinite" begin="1.3s"/></circle>
+        <circle r="3.4" fill="#2DD4BF"><animateMotion path="M 800 84 L 860 118" dur="1.6s" repeatCount="indefinite" begin="0.4s"/></circle>
+        <circle r="3.4" fill="#A5B4FC"><animateMotion path="M 804 156 L 860 118" dur="1.7s" repeatCount="indefinite" begin="1.1s"/></circle>
+      </g>
+
+      <!-- Ripples -->
+      <circle cx="700" cy="118" r="6" fill="none" stroke="#2DD4BF" stroke-width="1.5">
+        <animate attributeName="r" values="6;34;34" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.8;0;0" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="860" cy="118" r="6" fill="none" stroke="#818CF8" stroke-width="1.5">
+        <animate attributeName="r" values="6;26;26" dur="2.8s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.8;0;0" dur="2.8s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Nodes -->
+      <circle cx="596" cy="52" r="4.5" fill="#14B8A6"/>
+      <circle cx="596" cy="120" r="4.2" fill="#3B82F6"/>
+      <circle cx="596" cy="186" r="4.5" fill="#6366F1"/>
+      <circle cx="704" cy="42" r="4.2" fill="#60A5FA"/>
+      <circle cx="700" cy="118" r="6.5" fill="#2DD4BF" filter="url(#glow)"/>
+      <circle cx="708" cy="190" r="4.2" fill="#6366F1"/>
+      <circle cx="800" cy="84" r="5" fill="#60A5FA"/>
+      <circle cx="804" cy="156" r="5" fill="#818CF8"/>
+      <circle cx="860" cy="118" r="6" fill="#FFFFFF" filter="url(#glow)"/>
+    </g>
+
+    <!-- Staggered pop-in: Handle pill -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.1s" dur="0.45s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.1s" dur="0.55s" calcMode="spline" keySplines="0.16 1 0.3 1" fill="freeze"/>
+      <rect x="46" y="34" width="236" height="26" rx="13" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.1"/>
+      <circle cx="62" cy="47" r="3.4" fill="#2DD4BF">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="74" y="51" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">~/abhishek-kumar · ai-ml</text>
+    </g>
+
+    <!-- Staggered pop-in: Hero Name -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.22s" dur="0.5s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" begin="0.22s" dur="0.65s" calcMode="spline" keySplines="0.16 1 0.3 1" fill="freeze"/>
+      <text x="46" y="114" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="45" font-weight="800" letter-spacing="-1">Abhishek Kumar</text>
+    </g>
+
+    <!-- Staggered pop-in: Subtitle -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.38s" dur="0.5s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 16" to="0 0" begin="0.38s" dur="0.6s" calcMode="spline" keySplines="0.16 1 0.3 1" fill="freeze"/>
+      <text x="46" y="146" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500">AI / ML Engineer  ·  NLP  ·  LLMs  ·  Full-Stack Systems</text>
+    </g>
+
+    <!-- Staggered pop-in: Evergreen terminal line -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.55s" dur="0.5s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.55s" dur="0.55s" calcMode="spline" keySplines="0.16 1 0.3 1" fill="freeze"/>
+      <rect x="46" y="168" width="446" height="34" rx="8" fill="#090F1D" fill-opacity="0.94" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="60" y="189" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">$</text>
+      <text x="75" y="189" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8">build --focus "ml, nlp, llm, web" --live</text>
+      <text x="412" y="189" fill="#4ADE80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" font-weight="700">● ON</text>
+      <rect x="470" y="178" width="7" height="14" rx="1" fill="#2DD4BF">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Outer crisp border -->
+    <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="15.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>

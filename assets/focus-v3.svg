@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="138" viewBox="0 0 900 138" role="img" aria-label="Core engineering domains">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090F1D"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="g" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Pillar 1: Applied ML (staggered pop-in) -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.2s" dur="0.6s" calcMode="spline" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    <rect x="0.75" y="10.75" width="286" height="118" rx="13" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5">
+      <animate attributeName="stroke" values="#14B8A6;#1E293B;#1E293B;#14B8A6" keyTimes="0;0.33;0.85;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="20" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">01 · APPLIED ML</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700">Predictive Systems</text>
+    <text x="20" y="85" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5">Pipelines, bias audits, real inference</text>
+    <!-- Live mini loss/trend sparkline -->
+    <path d="M 20 112 L 58 106 L 96 110 L 134 99 L 172 103 L 210 95 L 260 92"
+          fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="260">
+      <animate attributeName="stroke-dashoffset" values="260;0;0" keyTimes="0;0.55;1" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="260" cy="92" r="3.2" fill="#2DD4BF" filter="url(#g)">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Pillar 2: NLP & LLMs -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.38s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.38s" dur="0.6s" calcMode="spline" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    <rect x="307" y="10.75" width="286" height="118" rx="13" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5">
+      <animate attributeName="stroke" values="#1E293B;#3B82F6;#1E293B;#1E293B" keyTimes="0;0.33;0.66;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="327" y="38" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">02 · NLP &amp; LLMS</text>
+    <text x="327" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700">Language Intelligence</text>
+    <text x="327" y="85" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5">Multilingual NLP, topics &amp; LLM tooling</text>
+    <!-- Live animated equalizer/token pulse bars -->
+    <g fill="#3B82F6">
+      <rect x="327" y="102" width="14" height="12" rx="3"><animate attributeName="height" values="8;20;8" dur="1.4s" begin="0s" repeatCount="indefinite"/><animate attributeName="y" values="108;96;108" dur="1.4s" begin="0s" repeatCount="indefinite"/></rect>
+      <rect x="348" y="98" width="14" height="16" rx="3"><animate attributeName="height" values="14;6;18;14" dur="1.6s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="y" values="102;110;98;102" dur="1.6s" begin="0.2s" repeatCount="indefinite"/></rect>
+      <rect x="369" y="96" width="14" height="18" rx="3"><animate attributeName="height" values="18;9;22;18" dur="1.3s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="y" values="98;107;94;98" dur="1.3s" begin="0.4s" repeatCount="indefinite"/></rect>
+      <rect x="390" y="103" width="14" height="11" rx="3"><animate attributeName="height" values="10;21;10" dur="1.5s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="y" values="106;95;106" dur="1.5s" begin="0.1s" repeatCount="indefinite"/></rect>
+      <rect x="411" y="99" width="14" height="15" rx="3"><animate attributeName="height" values="15;7;19;15" dur="1.7s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="101;109;97;101" dur="1.7s" begin="0.3s" repeatCount="indefinite"/></rect>
+      <rect x="432" y="102" width="14" height="12" rx="3"><animate attributeName="height" values="12;20;8;12" dur="1.4s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="y" values="104;96;108;104" dur="1.4s" begin="0.5s" repeatCount="indefinite"/></rect>
+      <rect x="453" y="100" width="14" height="14" rx="3" fill="#60A5FA"><animate attributeName="height" values="9;19;9" dur="1.5s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="107;97;107" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></rect>
+    </g>
+    <text x="480" y="112" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">tokens → insights</text>
+  </g>
+
+  <!-- Pillar 3: Full-Stack AI -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.56s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.56s" dur="0.6s" calcMode="spline" keySplines="0.16 1 0.3 1" fill="freeze"/>
+    <rect x="613.25" y="10.75" width="286" height="118" rx="13" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5">
+      <animate attributeName="stroke" values="#1E293B;#1E293B;#818CF8;#1E293B" keyTimes="0;0.55;0.82;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="633" y="38" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">03 · FULL-STACK AI</text>
+    <text x="633" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700">Live Products</text>
+    <text x="633" y="85" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5">Web apps, APIs &amp; browser extensions</text>
+    <!-- Live deploy signal -->
+    <line x1="633" y1="106" x2="862" y2="106" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+    <circle r="3.6" fill="#818CF8" filter="url(#g)">
+      <animateMotion path="M 633 106 L 862 106" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="633" cy="106" r="4" fill="#14B8A6"/>
+    <circle cx="747" cy="106" r="4" fill="#60A5FA"/>
+    <circle cx="862" cy="106" r="4.5" fill="#4ADE80">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
