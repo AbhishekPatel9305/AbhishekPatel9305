@@ -28,9 +28,3 @@ I build deployed, tested machine learning and web applications — focused on ap
 - **ML & NLP:** Python, scikit-learn, Pandas, NumPy, TF-IDF/NMF, Hugging Face Transformers, Streamlit
 - **Web & Systems:** TypeScript, JavaScript, React, HTML/CSS, Chrome Extensions (Manifest V3), REST APIs
 - **Engineering:** Git, GitHub Actions CI, pytest, Vercel, Streamlit Community Cloud
-
----
-
-### Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbhishekPatel9305&show_icons=true&hide_border=true&include_all_commits=true&theme=default&hide=issues,contribs)
