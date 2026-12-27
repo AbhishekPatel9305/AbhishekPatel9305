@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://abhishek-kumar-portfolio-lxx.caffeine.xyz/"><img src="assets/hero-v3.svg" alt="Abhishek Kumar — AI/ML Engineer" width="100%" /></a>
+<a href="https://abhishek-kumar-portfolio-eta.vercel.app/"><img src="assets/hero-v3.svg" alt="Abhishek Kumar — AI/ML Engineer" width="100%" /></a>
 
 <br/>
 
-<a href="https://abhishek-kumar-portfolio-lxx.caffeine.xyz/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="36"/></a>
+<a href="https://abhishek-kumar-portfolio-eta.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="36"/></a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/abhishekkumar9305/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36"/></a>
 &nbsp;&nbsp;
@@ -67,7 +67,7 @@
     <td width="50%" valign="top">
       <h4>Personal Portfolio</h4>
       <p>
-        <a href="https://abhishek-kumar-portfolio-lxx.caffeine.xyz/"><img src="assets/badge-live-portfolio.svg" alt="Live Portfolio" height="22"/></a>
+        <a href="https://abhishek-kumar-portfolio-eta.vercel.app/"><img src="assets/badge-live-portfolio.svg" alt="Live Portfolio" height="22"/></a>
       </p>
       <p>TypeScript portfolio website presenting deployed AI/ML and web projects, core technical capabilities, and engineering work in one place.</p>
       <p><sub><code>TypeScript</code> · <code>React</code> · <code>Web Engineering</code></sub></p>
