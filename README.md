@@ -7,6 +7,9 @@
 I build **deployed, real-world machine learning products** — not just notebooks. From bias-audited fraud detection and offline Chrome extensions to multilingual civic NLP command centers.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abhishek--kumar-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://abhishek-kumar-portfolio-lxx.caffeine.xyz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abhishekkumar9305-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekkumar9305/)
+[![Email](https://img.shields.io/badge/Email-abhishek7783patel%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishek7783patel@gmail.com)
+<br/>
 [![Fake Profile Detector](https://img.shields.io/badge/Live%20App-Fake%20Profile%20Detector-1D4ED8?style=for-the-badge&logo=streamlit&logoColor=white)](https://fake-profile-detection-using-m-krudhceug2t9vqbvb9uebu.streamlit.app/)
 [![Smart City NLP](https://img.shields.io/badge/Live%20App-Smart%20City%20NLP-0F766E?style=for-the-badge&logo=streamlit&logoColor=white)](https://public-feedback-analysis-system-for-smart-co74qyjmthl4hehefmzc.streamlit.app/)
 
@@ -94,6 +97,12 @@ I build **deployed, real-world machine learning products** — not just notebook
 - **Audit the data before trusting the metric** — check for leakage, label alignment bugs, and geographic/language shortcuts.
 - **Make predictions explainable** — surface counterfactual impacts or matched NLP signals alongside confidence scores.
 - **Ship usable interfaces** — wrap models in clean Streamlit apps, REST APIs, or offline browser extensions backed by automated tests and CI.
+
+## 📬 Connect
+
+- **LinkedIn:** [linkedin.com/in/abhishekkumar9305](https://www.linkedin.com/in/abhishekkumar9305/)
+- **Email:** [abhishek7783patel@gmail.com](mailto:abhishek7783patel@gmail.com)
+- **Portfolio:** [abhishek-kumar-portfolio-lxx.caffeine.xyz](https://abhishek-kumar-portfolio-lxx.caffeine.xyz/)
 
 <div align="center">
 
