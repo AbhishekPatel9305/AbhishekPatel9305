@@ -16,9 +16,14 @@
 
 <a href="#selected-projects"><img src="assets/focus-v3.svg" alt="Core focus: Applied ML, NLP and LLMs, Full-Stack AI" width="100%" /></a>
 
-<br/>
+<div align="center">
+  <a href="https://github.com/AbhishekPatel9305"><img src="assets/stat-contribs.svg" alt="Contributions (1Y)" width="24%" /></a>
+  <a href="https://github.com/AbhishekPatel9305?tab=repositories"><img src="assets/stat-repos.svg" alt="Public Repositories" width="24%" /></a>
+  <a href="https://github.com/AbhishekPatel9305?tab=stars"><img src="assets/stat-stars.svg" alt="Total Stars" width="24%" /></a>
+  <a href="https://github.com/AbhishekPatel9305?tab=followers"><img src="assets/stat-followers.svg" alt="Followers" width="24%" /></a>
+</div>
 
-<a href="https://github.com/AbhishekPatel9305?tab=repositories"><img src="assets/stats.svg" alt="Live GitHub activity statistics auto-updated daily via GitHub Actions" width="100%" /></a>
+<a href="https://github.com/AbhishekPatel9305?tab=repositories"><img src="assets/stats-lower.svg" alt="Top programming languages and 16-week activity" width="100%" /></a>
 
 ---
 

@@ -24,20 +24,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate live stats SVG
+      - name: Generate clickable live stats SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: AbhishekPatel9305
         run: python scripts/generate_stats.py
 
-      - name: Commit updated stats.svg if changed
+      - name: Commit updated stats SVGs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg
+          git add assets/stat-contribs.svg assets/stat-repos.svg assets/stat-stars.svg assets/stat-followers.svg assets/stats-lower.svg
           if git diff --cached --quiet; then
             echo "No stats change detected."
           else
-            git commit -m "chore: update live GitHub stats SVG"
+            git commit -m "chore: update clickable live GitHub stats SVGs"
             git push
           fi
