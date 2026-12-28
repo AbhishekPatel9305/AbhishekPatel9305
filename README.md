@@ -25,6 +25,10 @@
 
 <a href="https://github.com/AbhishekPatel9305?tab=repositories"><img src="assets/stats-lower.svg" alt="Top programming languages and 16-week activity" width="100%" /></a>
 
+<br/>
+
+<a href="https://github.com/AbhishekPatel9305"><img src="assets/snake-dark.svg" alt="Live contribution grid snake animation" width="100%" /></a>
+
 ---
 
 ### Selected Projects
@@ -81,3 +85,7 @@
 ### Technical Stack
 
 <a href="https://github.com/AbhishekPatel9305?tab=repositories"><img src="assets/stack.svg" alt="Technical stack: Python, scikit-learn, Pandas, NumPy, Transformers, TF-IDF/NMF, Streamlit, TypeScript, JavaScript, React, Chrome MV3, REST APIs, Git, GitHub Actions, pytest, Vercel, Streamlit Cloud" width="100%" /></a>
+
+<br/>
+
+<a href="mailto:abhishek7783patel@gmail.com"><img src="assets/footer-wave.svg" alt="Thanks for scrolling — let's build something intelligent" width="100%" /></a>

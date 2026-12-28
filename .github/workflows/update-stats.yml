@@ -36,11 +36,18 @@ jobs:
           GH_USERNAME: AbhishekPatel9305
         run: python scripts/generate_stats.py
 
+      - name: Generate live contribution snake SVG
+        uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: AbhishekPatel9305
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#2DD4BF&color_dots=#0F172A,#1E3A5F,#0D9488,#2DD4BF,#60A5FA
+
       - name: Commit updated stats SVGs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stat-contribs.svg assets/stat-repos.svg assets/stat-stars.svg assets/stat-followers.svg assets/stats-lower.svg
+          git add assets/stat-contribs.svg assets/stat-repos.svg assets/stat-stars.svg assets/stat-followers.svg assets/stats-lower.svg assets/snake-dark.svg
           if git diff --cached --quiet; then
             echo "No stats change detected."
           else
