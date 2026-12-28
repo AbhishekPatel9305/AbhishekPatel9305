@@ -2,7 +2,8 @@ name: Update Live GitHub Stats
 
 on:
   schedule:
-    - cron: "30 0 * * *"
+    # Runs every 4 hours at minute 17 to avoid top-of-hour GitHub cron delays
+    - cron: "17 */4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,9 +14,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-live-stats
+  cancel-in-progress: false
+
 jobs:
   update-stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
 

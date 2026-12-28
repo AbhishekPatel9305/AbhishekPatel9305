@@ -17,18 +17,22 @@ from __future__ import annotations
 import json
 import os
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
 USERNAME = os.environ.get("GH_USERNAME", "AbhishekPatel9305")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 ASSETS_DIR = Path(__file__).resolve().parents[1] / "assets"
+IST = timezone(timedelta(hours=5, minutes=30))
 
 GRAPHQL_QUERY = """
 query($login: String!) {
   user(login: $login) {
     followers { totalCount }
+    allPublicRepos: repositories(privacy: PUBLIC, ownerAffiliations: OWNER) {
+      totalCount
+    }
     repositories(first: 100, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER) {
       totalCount
       nodes {
@@ -90,7 +94,9 @@ def fetch_stats() -> dict:
 
     user = data["data"]["user"]
     repos = user["repositories"]["nodes"]
-    total_repos = int(user["repositories"]["totalCount"])
+    original_repos = int(user["repositories"]["totalCount"])
+    total_repos = int(user["allPublicRepos"]["totalCount"])
+    fork_repos = max(0, total_repos - original_repos)
     total_stars = sum(int(r.get("stargazerCount", 0)) for r in repos)
     followers = int(user["followers"]["totalCount"])
 
@@ -123,12 +129,14 @@ def fetch_stats() -> dict:
 
     return {
         "total_repos": total_repos,
+        "original_repos": original_repos,
+        "fork_repos": fork_repos,
         "total_stars": total_stars,
         "followers": followers,
         "total_contribs": total_contribs,
         "weekly_totals": weekly_totals,
         "top_langs": top_langs,
-        "updated_utc": datetime.now(timezone.utc).strftime("%d %b %Y"),
+        "updated_ist": datetime.now(IST).strftime("%d %b %Y · %H:%M IST"),
     }
 
 
@@ -205,7 +213,7 @@ def render_lower_svg(stats: dict) -> str:
             f'<text x="{lx + 124}" y="{ly}" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">{lang["pct"]:.1f}%</text>'
         )
 
-    updated_label = escape(stats["updated_utc"])
+    updated_label = escape(stats["updated_ist"])
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="114" viewBox="0 0 900 114" role="img" aria-label="Top programming languages and 16-week activity">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -237,7 +245,7 @@ def render_lower_svg(stats: dict) -> str:
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
     <text x="38" y="25" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6">TOP LANGUAGES &amp; 16-WEEK ACTIVITY</text>
-    <text x="876" y="25" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8">auto-synced {updated_label}</text>
+    <text x="876" y="25" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6">live · synced {updated_label}</text>
 
     <!-- Top Languages bar & legend -->
     <rect x="{lang_bar_x}" y="{lang_bar_y}" width="{lang_bar_w}" height="8" rx="4" fill="#1E293B"/>
@@ -259,6 +267,14 @@ def main() -> None:
     stats = fetch_stats()
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
+    forks = stats["fork_repos"]
+    if forks == 1:
+        repos_hint = f"{stats['original_repos']} own · 1 fork"
+    elif forks > 1:
+        repos_hint = f"{stats['original_repos']} own · {forks} forks"
+    else:
+        repos_hint = "Browse repos"
+
     tiles = {
         "stat-contribs.svg": render_kpi_tile(
             value=f"{stats['total_contribs']:,}",
@@ -271,7 +287,7 @@ def main() -> None:
             value=str(stats["total_repos"]),
             label="PUBLIC REPOS",
             accent="#2DD4BF",
-            hint="Browse repos",
+            hint=repos_hint,
             delay=0.5,
         ),
         "stat-stars.svg": render_kpi_tile(
