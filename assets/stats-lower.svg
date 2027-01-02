@@ -58,7 +58,7 @@
       <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
     <text x="40" y="25" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6">TOP LANGUAGES &amp; 16-WEEK ACTIVITY</text>
-    <text x="876" y="25" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6">live · synced 02 Jan 2027 · 03:47 IST</text>
+    <text x="876" y="25" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6">live · synced 02 Jan 2027 · 11:54 IST</text>
 
     <!-- Top Languages bar & animated shimmer -->
     <rect x="24" y="38" width="400" height="8" rx="4" fill="#1E293B"/>
